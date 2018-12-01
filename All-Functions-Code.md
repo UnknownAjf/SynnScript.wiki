@@ -23,6 +23,11 @@ Examples:
 
 `SynnScript("Created", "IsNukeOn", "BoolValue", true)`
 
+Current Properties Names:
+BoolValue
+BrickColor
+TeamColor
+
 Note - if you make the first value(path) Created it will auto find the object if it's made with the Create() command!
 
 
