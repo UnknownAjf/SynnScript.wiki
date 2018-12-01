@@ -1,5 +1,5 @@
 # What you would need: 
-Module(Link: WIP), Roblox Studio, and have eyes to read!
+Module Link(Link: https://www.roblox.com/catalog/02614189347), Roblox Studio, and have eyes to read!
 
 # Steps
 
