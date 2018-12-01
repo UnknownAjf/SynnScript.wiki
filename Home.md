@@ -4,7 +4,6 @@ This will teach you how to use the SynnScript module and stuff. This dose auto u
 # Example:
 
 `local SynnScript = require(02614189347)`
-
 `SynnScript.PrintHelp()`
 `SynnScript.Create("BoolValue", game.Workspace, "Test")`
 `SynnScript.ChangeProperties("Created", "Test", "BoolValue", true)`
